@@ -488,3 +488,4 @@ export async function  createEnchantActivateMessage  (data) {
 
   return ChatMessage.create(chatData);
 };
+

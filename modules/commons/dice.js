@@ -66,13 +66,13 @@ export async function AttributeRoll({
   }
 
   //Display a limited message if the player is not allowed to see the form
-  /**/
+  /*
   if (rollOptions.visibleByPlayers == 0) {
     Chat.AttributeRollToCustomLimitedMessage(roll, {
       ...extraMessageData,
     });
   }
-  /**/
+  */
 
   extraMessageData.actor = actor;
   Chat.AttributeRollToCustomFullMessage(roll, {
@@ -465,13 +465,13 @@ export async function DamageRoll({
   }
 
   // Message limité pour les joueurs sans permission
-  /**/ 
+  /*
   if (rollOptions.visibleByPlayers == 0) {
     await Chat.DamageRollToCustomLimitedMessage(roll, {
       ...extraMessageData,
     });
   }
-  /**/
+  */
 
     // Message complet
   extraMessageData.actor = actor;

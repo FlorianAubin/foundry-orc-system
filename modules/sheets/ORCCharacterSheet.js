@@ -1494,9 +1494,6 @@ async _onCapacityDeactivate(event) {
     let roll = new Roll(damageFormula);
     await  roll.evaluate();
     let damage = roll.total;
-    //If the formula is not trivial, display the roll in the chat
-    if (damageFormula.includes("d") || damageFormula.includes("+"))
-      ChatOrc.RollToSimpleCustomMessage({ roll: roll });
 
     //Apply the armor
     if (applyArmor) damage -= actorData.ap.value;
@@ -1581,9 +1578,6 @@ async _onCapacityDeactivate(event) {
     let roll = new Roll(healFormula);
     await  roll.evaluate();
     let heal = roll.total;
-    //If the formula is not trivial, display the roll in the chat
-    if (healFormula.includes("d") || healFormula.includes("+"))
-      ChatOrc.RollToSimpleCustomMessage({ roll: roll });
     //Apply the multiplier
     heal *= multiplier;
 
