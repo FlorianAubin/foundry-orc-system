@@ -1985,8 +1985,6 @@ async _onCapacityDeactivate(event) {
 
       //Equipable items
       if (item.type == "equipableitem" && itemData.equipped) {
-        actorData.magic.nSpell.value += itemData.nSpell;
-        actorData.magic.nInvoc.value += itemData.nInvoc;
 
         if (itemData.magicPower != ""  && itemData.magicPower != "0")
           if (actorData.magic.powerModif == "" || itemData.magicPower[0] == "-")
